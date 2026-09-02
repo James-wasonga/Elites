@@ -9,7 +9,7 @@ const WA_MSG = encodeURIComponent(
   'Hello, I came across Elites and I am interested in your services. I would like to get more information and discuss how you can help my business. Please get back to me at your earliest convenience. Thank you.'
 );
 
-// const FORMSPREE_URL = 'https://formspree.io/f/mbdvyalp';
+
 const FORMSPREE_URL = 'https://formspree.io/f/xkolbaag';
 
 export default function Contact() {
