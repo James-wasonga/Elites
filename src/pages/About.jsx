@@ -139,7 +139,7 @@ export default function About() {
               },
               {
                 dept: 'Executive Board',
-                role: 'Chief Tech',
+                role: 'Chief Technical Officer (CTO)',
                 name: 'James Wasonga',
                 desc: "The software architect behind Elites' digital infrastructure. James builds and maintains the ERP systems, websites, and tools that power every client engagement.",
                 img: '/images/team-member-2.jpg',
