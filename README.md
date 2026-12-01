@@ -1,6 +1,6 @@
-# Elites Stock & Tech Solutions — Website
+# Elites Stock & Tech Solutions - Website
 
-A world-class, fully responsive inventory and tech solutions website built with **React + Vite + Framer Motion**.
+A world-class, fully responsive inventory and tech solutions website.
 
 ---
 
@@ -62,10 +62,14 @@ elites/
 ```bash
 # 1. Unzip and navigate to the project folder
 cd elites
-
+```
+```bash
 # 2. Install dependencies
 npm install
 
+```
+
+```bash
 # 3. Start development server
 npm run dev
 ```
