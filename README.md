@@ -124,7 +124,7 @@ Follow the prompts. Done.
 6. Output directory: dist
 7. Click Deploy
 
-Your site goes live at elites.vercel.app (or your custom domain).
+Your site goes live at names.vercel.app (name is your custom domain).
 
 ---
 
